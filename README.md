@@ -59,9 +59,10 @@ World ranks (of 137, 1 = highest):
 **Written answer.** (i) The log axis (b) gives the truer picture because equal vertical distances mean equal percentage growth. On the linear axis (a), the curve looks like it takes off after 2005 partly because the level is already higher. The log axis shows the real pattern: about 1.7% a year in 1950–1970, 1.0% in 1970–1990, 1.3% in 1990–2005 and 2.7% in 2005–2022.
 
 (ii) I chose 1963, Kenya's independence year, so the index shows performance since independence: income roughly tripled (about 299 in 2022). A different base changes the story: with 1990 as the base, 2022 would read only about 191, and with 1950 it would read 328.
-
 (iii) The centered 5-year average needs two future years, so it stops in 2020 and has no values for 2021–2022. The HP trend uses the whole sample, so it continues to 2022 as a smooth line (about 2% a year) that mostly ignores the 2020 dip, though it is less reliable at the end of a sample.
+
 Base year: **1963**. Average annual growth 1950–2022 = 100·(ln 3,403.9 − ln 1,038.0)/72 = **1.65 %**.
+
 ---
 ## Question 4 – Your countries among the world's trajectories
 ![Figure 4a](figures/fig4a_trajectories.svg)
