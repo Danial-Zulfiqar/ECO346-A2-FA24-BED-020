@@ -1,7 +1,8 @@
 # ECO346 – Assignment 2 (Fall 2026), Section A
 
  **Name:** Danial Zulfiqar
-**Registration number:** FA24-BED-020  **Section:** A
+**Registration number:** FA24-BED-020  
+**Section:** A
 **Focus country:** Kenya (KEN)  **Other countries:** Indonesia (IDN), Namibia (NAM), Morocco (MAR), Chile (CHL), Pakistan (PAK)
 **Language:** Python
 
