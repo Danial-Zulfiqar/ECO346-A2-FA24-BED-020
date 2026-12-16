@@ -1,0 +1,342 @@
+{
+  "Q1_ranks_focus": {
+    "I1": 123,
+    "I2": 124,
+    "I3": 120
+  },
+  "Q1_ranks_all_six": {
+    "KEN": {
+      "I1": 123,
+      "I2": 124,
+      "I3": 120
+    },
+    "IDN": {
+      "I1": 91,
+      "I2": 88,
+      "I3": 85
+    },
+    "NAM": {
+      "I1": 110,
+      "I2": 104,
+      "I3": 106
+    },
+    "MAR": {
+      "I1": 80,
+      "I2": 80,
+      "I3": 89
+    },
+    "CHL": {
+      "I1": 11,
+      "I2": 11,
+      "I3": 15
+    },
+    "PAK": {
+      "I1": 116,
+      "I2": 117,
+      "I3": 128
+    }
+  },
+  "Q1_mean_abs_rank_change_I1_to_I2": 1.83,
+  "Q1_mean_abs_rank_change_I1_to_I3": 6.33,
+  "Q1_max_abs_change_I1_to_I2": 6,
+  "Q1_max_abs_change_I1_to_I3": 12,
+  "Q1_world_spearman_I1_I2": 0.9934,
+  "Q1_world_spearman_I1_I3": 0.9888,
+  "Q2_mean_abs_corr": {
+    "lfp_female": 0.044,
+    "urban": 0.555,
+    "fertility": 0.63,
+    "ter_gross": 0.636,
+    "internet": 0.664,
+    "life_exp": 0.687,
+    "u5mr": 0.688,
+    "ln GDP pc": 0.7
+  },
+  "Q2_least_correlated": "lfp_female",
+  "Q2_rho": {
+    "ln GDP pc": {
+      "ln GDP pc": 1.0,
+      "life_exp": 0.861,
+      "u5mr": -0.851,
+      "ter_gross": 0.756,
+      "internet": 0.862,
+      "lfp_female": 0.13,
+      "fertility": -0.766,
+      "urban": 0.675
+    },
+    "life_exp": {
+      "ln GDP pc": 0.861,
+      "life_exp": 1.0,
+      "u5mr": -0.879,
+      "ter_gross": 0.772,
+      "internet": 0.81,
+      "lfp_female": -0.009,
+      "fertility": -0.768,
+      "urban": 0.71
+    },
+    "u5mr": {
+      "ln GDP pc": -0.851,
+      "life_exp": -0.879,
+      "u5mr": 1.0,
+      "ter_gross": -0.794,
+      "internet": -0.795,
+      "lfp_female": -0.058,
+      "fertility": 0.827,
+      "urban": -0.612
+    },
+    "ter_gross": {
+      "ln GDP pc": 0.756,
+      "life_exp": 0.772,
+      "u5mr": -0.794,
+      "ter_gross": 1.0,
+      "internet": 0.721,
+      "lfp_female": 0.014,
+      "fertility": -0.758,
+      "urban": 0.635
+    },
+    "internet": {
+      "ln GDP pc": 0.862,
+      "life_exp": 0.81,
+      "u5mr": -0.795,
+      "ter_gross": 0.721,
+      "internet": 1.0,
+      "lfp_female": 0.027,
+      "fertility": -0.703,
+      "urban": 0.731
+    },
+    "lfp_female": {
+      "ln GDP pc": 0.13,
+      "life_exp": -0.009,
+      "u5mr": -0.058,
+      "ter_gross": 0.014,
+      "internet": 0.027,
+      "lfp_female": 1.0,
+      "fertility": -0.068,
+      "urban": 0.001
+    },
+    "fertility": {
+      "ln GDP pc": -0.766,
+      "life_exp": -0.768,
+      "u5mr": 0.827,
+      "ter_gross": -0.758,
+      "internet": -0.703,
+      "lfp_female": -0.068,
+      "fertility": 1.0,
+      "urban": -0.523
+    },
+    "urban": {
+      "ln GDP pc": 0.675,
+      "life_exp": 0.71,
+      "u5mr": -0.612,
+      "ter_gross": 0.635,
+      "internet": 0.731,
+      "lfp_female": 0.001,
+      "fertility": -0.523,
+      "urban": 1.0
+    }
+  },
+  "Q2_scores_six": {
+    "KEN": {
+      "GDP per capita (log)": 0.614,
+      "Life expectancy": 0.674,
+      "Child survival (U5MR reversed)": 0.806,
+      "Tertiary enrollment": 0.104,
+      "Internet use": 0.35,
+      "Women's labor participation": 0.63
+    },
+    "IDN": {
+      "GDP per capita (log)": 0.751,
+      "Life expectancy": 0.789,
+      "Child survival (U5MR reversed)": 0.912,
+      "Tertiary enrollment": 0.449,
+      "Internet use": 0.728,
+      "Women's labor participation": 0.536
+    },
+    "NAM": {
+      "GDP per capita (log)": 0.7,
+      "Life expectancy": 0.731,
+      "Child survival (U5MR reversed)": 0.802,
+      "Tertiary enrollment": 0.261,
+      "Internet use": 0.649,
+      "Women's labor participation": 0.549
+    },
+    "MAR": {
+      "GDP per capita (log)": 0.682,
+      "Life expectancy": 0.854,
+      "Child survival (U5MR reversed)": 0.922,
+      "Tertiary enrollment": 0.482,
+      "Internet use": 0.912,
+      "Women's labor participation": 0.198
+    },
+    "CHL": {
+      "GDP per capita (log)": 0.863,
+      "Life expectancy": 0.944,
+      "Child survival (U5MR reversed)": 0.966,
+      "Tertiary enrollment": 1.0,
+      "Internet use": 0.956,
+      "Women's labor participation": 0.528
+    },
+    "PAK": {
+      "GDP per capita (log)": 0.605,
+      "Life expectancy": 0.735,
+      "Child survival (U5MR reversed)": 0.72,
+      "Tertiary enrollment": 0.109,
+      "Internet use": 0.573,
+      "Women's labor participation": 0.24
+    }
+  },
+  "Q2_raw_six": {
+    "KEN": {
+      "gdppc_ppp": 5841.6,
+      "life_exp": 63.83,
+      "u5mr": 38.8,
+      "ter_gross": 10.42,
+      "internet": 34.98,
+      "lfp_female": 63.01,
+      "fertility": 3.17,
+      "urban": 31.89
+    },
+    "IDN": {
+      "gdppc_ppp": 14470.72,
+      "life_exp": 71.29,
+      "u5mr": 17.7,
+      "ter_gross": 44.88,
+      "internet": 72.78,
+      "lfp_female": 53.59,
+      "fertility": 2.12,
+      "urban": 58.75
+    },
+    "NAM": {
+      "gdppc_ppp": 10276.37,
+      "life_exp": 67.52,
+      "u5mr": 39.5,
+      "ter_gross": 26.11,
+      "internet": 64.87,
+      "lfp_female": 54.91,
+      "fertility": 3.21,
+      "urban": 50.41
+    },
+    "MAR": {
+      "gdppc_ppp": 9162.75,
+      "life_exp": 75.49,
+      "u5mr": 15.7,
+      "ter_gross": 48.18,
+      "internet": 91.2,
+      "lfp_female": 19.83,
+      "fertility": 2.21,
+      "urban": 62.8
+    },
+    "CHL": {
+      "gdppc_ppp": 30267.64,
+      "life_exp": 81.36,
+      "u5mr": 6.8,
+      "ter_gross": 110.18,
+      "internet": 95.59,
+      "lfp_female": 52.78,
+      "fertility": 1.14,
+      "urban": 89.0
+    },
+    "PAK": {
+      "gdppc_ppp": 5502.07,
+      "life_exp": 67.8,
+      "u5mr": 56.0,
+      "ter_gross": 10.86,
+      "internet": 57.25,
+      "lfp_female": 23.99,
+      "fertility": 3.55,
+      "urban": 39.17
+    }
+  },
+  "Q3_base_year": 1963,
+  "Q3_avg_growth_pct": 1.65,
+  "Q3_gdppc_1950": 1038.0,
+  "Q3_gdppc_2022": 3403.9,
+  "Q3_last5": {
+    "year": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "gdppc": [
+      3120.4,
+      3207.3,
+      3129.6,
+      3292.8,
+      3403.9
+    ],
+    "ma5": [
+      8.0358,
+      8.0561,
+      8.0799,
+      null,
+      null
+    ],
+    "hp": [
+      8.0418,
+      8.0628,
+      8.0836,
+      8.1045,
+      8.1254
+    ],
+    "log_y": [
+      8.0457,
+      8.0732,
+      8.0487,
+      8.0995,
+      8.1327
+    ]
+  },
+  "Q4_doubling_years": {
+    "KEN": 2005,
+    "IDN": 1977,
+    "NAM": 2011,
+    "MAR": 1998,
+    "CHL": 1992,
+    "PAK": 1983
+  },
+  "Q4_doubling_focus": 2005,
+  "Q4_event_time_values": {
+    "KEN": {
+      "t+10": 135.4,
+      "t+25": null,
+      "first_available_t": -10
+    },
+    "IDN": {
+      "t+10": 126.2,
+      "t+25": 214.2,
+      "first_available_t": -10
+    },
+    "NAM": {
+      "t+10": 95.0,
+      "t+25": null,
+      "first_available_t": -10
+    },
+    "MAR": {
+      "t+10": 138.1,
+      "t+25": null,
+      "first_available_t": -10
+    },
+    "CHL": {
+      "t+10": 131.7,
+      "t+25": 184.4,
+      "first_available_t": -10
+    },
+    "PAK": {
+      "t+10": 133.7,
+      "t+25": 203.4,
+      "first_available_t": -10
+    }
+  },
+  "Q4_sd6_1950": 0.74,
+  "Q4_sd6_2022": 0.66,
+  "Q4_sd141_1950": 0.94,
+  "Q4_sd141_2022": 1.27,
+  "Q4_sd6_1950_populationSD": 0.68,
+  "Q4_sd6_2022_populationSD": 0.6,
+  "Q4_sd6_min_year": 1985,
+  "Q4_sd6_max_year": 1966,
+  "Q4_sd6_min": 0.584,
+  "Q4_sd6_max": 0.826
+}
